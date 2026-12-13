@@ -9,6 +9,19 @@ import "./index.css";
 const projects = [
   {
     number: "01",
+    title: "RAKSHA Voice",
+    category: "DISASTER SAFETY · VOICE AI · HACKODISHA 6.0",
+    description:
+      "A mobile-friendly proposed disaster-safety prototype with Kendrapara shelter information, simulated alerts, Gnani.ai voice interaction, family check-ins, and cached information.",
+    tags: ["Disaster Safety", "Voice AI", "React", "Gnani.ai"],
+    status: "HackOdisha 6.0 · Concept prototype",
+    link: "https://github.com/priyanshusingh-codes/raksha-voice",
+    demoLink: "https://raksha-voice-eksy7j90m-army-ants1.vercel.app/",
+    videoLink: "https://youtu.be/eLNh_p1Dlug",
+    featured: true,
+  },
+  {
+    number: "02",
     title: "AICTE Application Validation Desk",
     category: "AI · DOCUMENT VALIDATION · SIH",
     description:
@@ -19,7 +32,7 @@ const projects = [
     featured: true,
   },
   {
-    number: "02",
+    number: "03",
     title: "Rail ETA Forecasting",
     category: "RAILWAY PREDICTION · SIH 2026",
     description:
@@ -30,7 +43,7 @@ const projects = [
     featured: true,
   },
   {
-    number: "03",
+    number: "04",
     title: "RailPredict ML",
     category: "MACHINE LEARNING · PYTHON",
     description:
@@ -41,7 +54,7 @@ const projects = [
     featured: true,
   },
   {
-    number: "04",
+    number: "05",
     title: "DSA-Journey",
     category: "DATA STRUCTURES & ALGORITHMS",
     description:
@@ -51,7 +64,7 @@ const projects = [
     link: "https://github.com/priyanshusingh-codes/DSA-Journey",
   },
   {
-    number: "05",
+    number: "06",
     title: "C-Journey",
     category: "PROGRAMMING FUNDAMENTALS",
     description:
@@ -61,7 +74,7 @@ const projects = [
     link: "https://github.com/priyanshusingh-codes/C-Journey",
   },
   {
-    number: "06",
+    number: "07",
     title: "Salesman Salary Calculator",
     category: "C · BEGINNER PROJECT",
     description:
@@ -71,7 +84,7 @@ const projects = [
     link: "https://github.com/priyanshusingh-codes/salesman-salary-c",
   },
   {
-    number: "07",
+    number: "08",
     title: "c_lang",
     category: "OPEN-SOURCE COLLABORATION",
     description:
@@ -81,7 +94,7 @@ const projects = [
     link: "https://github.com/priyanshusingh-codes/c_lang",
   },
   {
-    number: "08",
+    number: "09",
     title: "C-Projects",
     category: "C PROGRAMMING",
     description:
@@ -91,7 +104,7 @@ const projects = [
     link: "https://github.com/priyanshusingh-codes/C-Projects",
   },
   {
-    number: "09",
+    number: "10",
     title: "Git Journey",
     category: "DEVELOPER WORKFLOW",
     description:
@@ -231,20 +244,34 @@ function ProjectCard({ project }) {
       <div className="project-footer">
         <span>{project.status}</span>
 
-        {project.link ? (
-          <a
-            href={project.link}
-            target="_blank"
-            rel="noreferrer"
-            aria-label={`View ${project.title} repository`}
-          >
-            View repository ↗
-          </a>
-        ) : (
-          <span className="private-label">
-            Not publicly accessible
-          </span>
-        )}
+        <div className="project-links">
+          {project.demoLink && (
+            <a href={project.demoLink} target="_blank" rel="noreferrer">
+              Live demo ↗
+            </a>
+          )}
+
+          {project.videoLink && (
+            <a href={project.videoLink} target="_blank" rel="noreferrer">
+              Demo video ↗
+            </a>
+          )}
+
+          {project.link ? (
+            <a
+              href={project.link}
+              target="_blank"
+              rel="noreferrer"
+              aria-label={`View ${project.title} repository`}
+            >
+              {project.demoLink ? "Source ↗" : "View repository ↗"}
+            </a>
+          ) : (
+            <span className="private-label">
+              Not publicly accessible
+            </span>
+          )}
+        </div>
       </div>
     </article>
   );
