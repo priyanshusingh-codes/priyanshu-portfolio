@@ -422,6 +422,15 @@ function App() {
               >
                 GitHub ↗
               </a>
+
+              <a
+                className="button button-secondary"
+                href="https://www.linkedin.com/in/priyanshu-singh-510952305/"
+                target="_blank"
+                rel="noreferrer"
+              >
+                LinkedIn ↗
+              </a>
             </div>
 
             <div className="hero-meta">
